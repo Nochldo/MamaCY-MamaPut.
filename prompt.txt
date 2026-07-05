@@ -1,0 +1,17 @@
+USING CHAIN OF THOUGHT PROMPTING:
+
+[HEADER SECTION]:
+Hello Chatgpt, good afternoon and how are you doing today. please help me and Make a header for my single site landing page of Nigeria restuarant called "Mama put online" a sub-header that contains The Dishes, the Customers Review and contact section. 
+(NOTE): After the code was generated i copied it to my VSCode and did most of the changes, from the name, to the color and I added a search bar.
+
+[HERO SECTION]:
+Thank you Chatgpt now build me the hero page of the let it contain write up and pictures of dishes that we offer, I want to also vibe engineer it, So make it easy and simple.
+(NOTE): After the code was generated, I vibe engineered the write up and change the color to my taste. I also downloaded pictured from the internet and merge it into one jpg picture that i used for the hero section image.
+
+[BODY SECTION]
+You have done great so far and I appreciate you. Now build me the Body section, this will contain the menu for the list of delicacy that we offer. I want it to contain 8 cards of different Nigerian dishes with their names and price tags.
+(NOTE): I was able to extend the cards to 12 and changed the colors to remain consistance.
+
+[FOOTER SECTION]
+Now build me a footer section that will include the name, the phone contact and social media links
+(NOTE): I added a slogan and changed the name and phone number and included more social media links through Vibe engineering.
